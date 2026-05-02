@@ -1,0 +1,9 @@
+{
+	"name": "electrical-solutions",
+	"version": "0.0.1",
+	"title": "Electrical Solutions",
+	"author": "GrunclePug",
+	"factorio_version": "2.0",
+	"description": "Better panels and bigger batteries, because your factory deserves better.",
+	"dependencies": [ "base >= 2.0.0", "space-age >= 2.0.0" ]
+}

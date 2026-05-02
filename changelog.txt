@@ -1,0 +1,12 @@
+---------------------------------------------------------------------------------------------------
+Version: 0.0.1
+Date: 2026.05.02
+  Features:
+    - Initial release of Electrical Solutions.
+    - Added Industrial Macerator and Compressor entities.
+    - Added high-density Solar Panels and Accumulators (T2 & T3).
+    - Introduced material processing for Sand, Glass, Graphene, and Diamonds.
+    - Integrated metallurgy recipes for Molten Glass and Diamond Glass using the Foundry.
+  Scientific:
+    - Implemented specific states of matter (solid, liquid) for all new materials.
+    - Added scientifically grounded descriptions for all technologies and items.
